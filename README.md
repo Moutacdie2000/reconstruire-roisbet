@@ -95,7 +95,7 @@ La série raconte le chantier après coup, épisode par épisode. Chaque épisod
 
 ### Contributions dans les dépôts privés
 
-Une carte GitHub par dépôt, nommée par sa fonction : mes commits, mes lignes et mon rang parmi les contributeurs. La page Contributeurs de GitHub ne compte que les commits de la branche principale de chaque dépôt (travail fusionné, commits de fusion exclus) : ces chiffres sont donc inférieurs à mon total global de plus de 5 300 commits sur l'ensemble des branches.
+La page Contributeurs de GitHub de chaque dépôt, en entier, nommée par sa fonction : l'historique des commits du dépôt et ma carte (commits, lignes, rang) ; les autres contributeurs sont floutés. La page Contributeurs de GitHub ne compte que les commits de la branche principale de chaque dépôt (travail fusionné, commits de fusion exclus) : ces chiffres sont donc inférieurs à mon total global de plus de 5 300 commits sur l'ensemble des branches.
 
 **24 dépôts, 3 487 commits sur les branches principales, n°1 sur 11.**
 
@@ -128,44 +128,52 @@ Une carte GitHub par dépôt, nommée par sa fonction : mes commits, mes lignes 
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="media/github/cartes/back-office.png"><img src="media/github/cartes/back-office.png" width="320" alt="Back-office : 1 219 commits, n°1"></a><br><b>Back-office</b><br>Interface · 1 219 commits · n°1</td>
-<td align="center" width="33%"><a href="media/github/cartes/caisse-pos.png"><img src="media/github/cartes/caisse-pos.png" width="320" alt="Caisse POS : 356 commits, n°1"></a><br><b>Caisse POS</b><br>Interface · 356 commits · n°1</td>
-<td align="center" width="33%"><a href="media/github/cartes/tickets-paris.png"><img src="media/github/cartes/tickets-paris.png" width="320" alt="Tickets et paris : 336 commits, n°1"></a><br><b>Tickets et paris</b><br>Service · 336 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/back-office.webp"><img src="media/github/pages/back-office.webp" width="420" alt="Page Contributeurs GitHub, Back-office : 1 219 commits, n°1"></a><br><b>Back-office</b><br>Interface · 1 219 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/caisse-pos.webp"><img src="media/github/pages/caisse-pos.webp" width="420" alt="Page Contributeurs GitHub, Caisse POS : 356 commits, n°1"></a><br><b>Caisse POS</b><br>Interface · 356 commits · n°1</td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="media/github/cartes/cotes.png"><img src="media/github/cartes/cotes.png" width="320" alt="Cotes (fournisseurs) : 324 commits, n°3"></a><br><b>Cotes (fournisseurs)</b><br>Service · 324 commits · n°3</td>
-<td align="center" width="33%"><a href="media/github/cartes/portefeuille.png"><img src="media/github/cartes/portefeuille.png" width="320" alt="Portefeuille : 303 commits, n°1"></a><br><b>Portefeuille</b><br>Service · 303 commits · n°1</td>
-<td align="center" width="33%"><a href="media/github/cartes/authentification.png"><img src="media/github/cartes/authentification.png" width="320" alt="Authentification et droits : 201 commits, n°1"></a><br><b>Authentification et droits</b><br>Service · 201 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/tickets-paris.webp"><img src="media/github/pages/tickets-paris.webp" width="420" alt="Page Contributeurs GitHub, Tickets et paris : 336 commits, n°1"></a><br><b>Tickets et paris</b><br>Service · 336 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/cotes.webp"><img src="media/github/pages/cotes.webp" width="420" alt="Page Contributeurs GitHub, Cotes (fournisseurs) : 324 commits, n°3"></a><br><b>Cotes (fournisseurs)</b><br>Service · 324 commits · n°3</td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="media/github/cartes/site-joueur.png"><img src="media/github/cartes/site-joueur.png" width="320" alt="Site joueur : 196 commits, n°2"></a><br><b>Site joueur</b><br>Interface · 196 commits · n°2</td>
-<td align="center" width="33%"><a href="media/github/cartes/poste-parieur.png"><img src="media/github/cartes/poste-parieur.png" width="320" alt="Poste parieur et codes de réservation : 123 commits, n°1"></a><br><b>Poste parieur et codes de réservation</b><br>Interface · 123 commits · n°1</td>
-<td align="center" width="33%"><a href="media/github/cartes/promotions.png"><img src="media/github/cartes/promotions.png" width="320" alt="Promotions et fidélité : 71 commits, n°1"></a><br><b>Promotions et fidélité</b><br>Service · 71 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/portefeuille.webp"><img src="media/github/pages/portefeuille.webp" width="420" alt="Page Contributeurs GitHub, Portefeuille : 303 commits, n°1"></a><br><b>Portefeuille</b><br>Service · 303 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/authentification.webp"><img src="media/github/pages/authentification.webp" width="420" alt="Page Contributeurs GitHub, Authentification et droits : 201 commits, n°1"></a><br><b>Authentification et droits</b><br>Service · 201 commits · n°1</td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="media/github/cartes/pare-feu.png"><img src="media/github/cartes/pare-feu.png" width="320" alt="Pare-feu des paris : 57 commits, n°2"></a><br><b>Pare-feu des paris</b><br>Service · 57 commits · n°2</td>
-<td align="center" width="33%"><a href="media/github/cartes/bibliotheques.png"><img src="media/github/cartes/bibliotheques.png" width="320" alt="Bibliothèques partagées : 49 commits, n°2"></a><br><b>Bibliothèques partagées</b><br>Outillage · 49 commits · n°2</td>
-<td align="center" width="33%"><a href="media/github/cartes/espace-partenaires.png"><img src="media/github/cartes/espace-partenaires.png" width="320" alt="Espace partenaires : 35 commits, n°1"></a><br><b>Espace partenaires</b><br>Interface · 35 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/site-joueur.webp"><img src="media/github/pages/site-joueur.webp" width="420" alt="Page Contributeurs GitHub, Site joueur : 196 commits, n°2"></a><br><b>Site joueur</b><br>Interface · 196 commits · n°2</td>
+<td align="center" width="50%"><a href="media/github/pages/poste-parieur.webp"><img src="media/github/pages/poste-parieur.webp" width="420" alt="Page Contributeurs GitHub, Poste parieur et codes de réservation : 123 commits, n°1"></a><br><b>Poste parieur et codes de réservation</b><br>Interface · 123 commits · n°1</td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="media/github/cartes/bornes.png"><img src="media/github/cartes/bornes.png" width="320" alt="Bornes et terminal : 35 commits, n°3"></a><br><b>Bornes et terminal</b><br>Interface · 35 commits · n°3</td>
-<td align="center" width="33%"><a href="media/github/cartes/support-service.png"><img src="media/github/cartes/support-service.png" width="320" alt="Support (service) : 34 commits, n°2"></a><br><b>Support (service)</b><br>Service · 34 commits · n°2</td>
-<td align="center" width="33%"><a href="media/github/cartes/contenu.png"><img src="media/github/cartes/contenu.png" width="320" alt="Contenu : 33 commits, n°1"></a><br><b>Contenu</b><br>Service · 33 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/promotions.webp"><img src="media/github/pages/promotions.webp" width="420" alt="Page Contributeurs GitHub, Promotions et fidélité : 71 commits, n°1"></a><br><b>Promotions et fidélité</b><br>Service · 71 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/pare-feu.webp"><img src="media/github/pages/pare-feu.webp" width="420" alt="Page Contributeurs GitHub, Pare-feu des paris : 57 commits, n°2"></a><br><b>Pare-feu des paris</b><br>Service · 57 commits · n°2</td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="media/github/cartes/diffusion.png"><img src="media/github/cartes/diffusion.png" width="320" alt="Diffusion : 25 commits, n°1"></a><br><b>Diffusion</b><br>Service · 25 commits · n°1</td>
-<td align="center" width="33%"><a href="media/github/cartes/audit.png"><img src="media/github/cartes/audit.png" width="320" alt="Audit : 24 commits, n°1"></a><br><b>Audit</b><br>Service · 24 commits · n°1</td>
-<td align="center" width="33%"><a href="media/github/cartes/console-support.png"><img src="media/github/cartes/console-support.png" width="320" alt="Console support : 23 commits, n°2"></a><br><b>Console support</b><br>Interface · 23 commits · n°2</td>
+<td align="center" width="50%"><a href="media/github/pages/bibliotheques.webp"><img src="media/github/pages/bibliotheques.webp" width="420" alt="Page Contributeurs GitHub, Bibliothèques partagées : 49 commits, n°2"></a><br><b>Bibliothèques partagées</b><br>Outillage · 49 commits · n°2</td>
+<td align="center" width="50%"><a href="media/github/pages/espace-partenaires.webp"><img src="media/github/pages/espace-partenaires.webp" width="420" alt="Page Contributeurs GitHub, Espace partenaires : 35 commits, n°1"></a><br><b>Espace partenaires</b><br>Interface · 35 commits · n°1</td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="media/github/cartes/infrastructure.png"><img src="media/github/cartes/infrastructure.png" width="320" alt="Infrastructure et déploiement : 18 commits, n°3"></a><br><b>Infrastructure et déploiement</b><br>Outillage · 18 commits · n°3</td>
-<td align="center" width="33%"><a href="media/github/cartes/ecran-tv.png"><img src="media/github/cartes/ecran-tv.png" width="320" alt="Écran TV de salle : 9 commits, n°3"></a><br><b>Écran TV de salle</b><br>Interface · 9 commits · n°3</td>
-<td align="center" width="33%"><a href="media/github/cartes/scripts.png"><img src="media/github/cartes/scripts.png" width="320" alt="Scripts d’exploitation : 9 commits, n°5"></a><br><b>Scripts d’exploitation</b><br>Outillage · 9 commits · n°5</td>
+<td align="center" width="50%"><a href="media/github/pages/bornes.webp"><img src="media/github/pages/bornes.webp" width="420" alt="Page Contributeurs GitHub, Bornes et terminal : 35 commits, n°3"></a><br><b>Bornes et terminal</b><br>Interface · 35 commits · n°3</td>
+<td align="center" width="50%"><a href="media/github/pages/support-service.webp"><img src="media/github/pages/support-service.webp" width="420" alt="Page Contributeurs GitHub, Support (service) : 34 commits, n°2"></a><br><b>Support (service)</b><br>Service · 34 commits · n°2</td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="media/github/cartes/workspace.png"><img src="media/github/cartes/workspace.png" width="320" alt="Espace de travail de la plateforme : 3 commits, n°2"></a><br><b>Espace de travail de la plateforme</b><br>Outillage · 3 commits · n°2</td>
-<td align="center" width="33%"><a href="media/github/cartes/kiosque.png"><img src="media/github/cartes/kiosque.png" width="320" alt="Kiosque : 2 commits, n°4"></a><br><b>Kiosque</b><br>Interface · 2 commits · n°4</td>
-<td align="center" width="33%"><a href="media/github/cartes/terminal-ancien.png"><img src="media/github/cartes/terminal-ancien.png" width="320" alt="Terminal (ancienne version) : 2 commits, n°5"></a><br><b>Terminal (ancienne version)</b><br>Interface · 2 commits · n°5</td>
+<td align="center" width="50%"><a href="media/github/pages/contenu.webp"><img src="media/github/pages/contenu.webp" width="420" alt="Page Contributeurs GitHub, Contenu : 33 commits, n°1"></a><br><b>Contenu</b><br>Service · 33 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/diffusion.webp"><img src="media/github/pages/diffusion.webp" width="420" alt="Page Contributeurs GitHub, Diffusion : 25 commits, n°1"></a><br><b>Diffusion</b><br>Service · 25 commits · n°1</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="media/github/pages/audit.webp"><img src="media/github/pages/audit.webp" width="420" alt="Page Contributeurs GitHub, Audit : 24 commits, n°1"></a><br><b>Audit</b><br>Service · 24 commits · n°1</td>
+<td align="center" width="50%"><a href="media/github/pages/console-support.webp"><img src="media/github/pages/console-support.webp" width="420" alt="Page Contributeurs GitHub, Console support : 23 commits, n°2"></a><br><b>Console support</b><br>Interface · 23 commits · n°2</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="media/github/pages/infrastructure.webp"><img src="media/github/pages/infrastructure.webp" width="420" alt="Page Contributeurs GitHub, Infrastructure et déploiement : 18 commits, n°3"></a><br><b>Infrastructure et déploiement</b><br>Outillage · 18 commits · n°3</td>
+<td align="center" width="50%"><a href="media/github/pages/ecran-tv.webp"><img src="media/github/pages/ecran-tv.webp" width="420" alt="Page Contributeurs GitHub, Écran TV de salle : 9 commits, n°3"></a><br><b>Écran TV de salle</b><br>Interface · 9 commits · n°3</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="media/github/pages/scripts.webp"><img src="media/github/pages/scripts.webp" width="420" alt="Page Contributeurs GitHub, Scripts d’exploitation : 9 commits, n°5"></a><br><b>Scripts d’exploitation</b><br>Outillage · 9 commits · n°5</td>
+<td align="center" width="50%"><a href="media/github/pages/workspace.webp"><img src="media/github/pages/workspace.webp" width="420" alt="Page Contributeurs GitHub, Espace de travail de la plateforme : 3 commits, n°2"></a><br><b>Espace de travail de la plateforme</b><br>Outillage · 3 commits · n°2</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="media/github/pages/kiosque.webp"><img src="media/github/pages/kiosque.webp" width="420" alt="Page Contributeurs GitHub, Kiosque : 2 commits, n°4"></a><br><b>Kiosque</b><br>Interface · 2 commits · n°4</td>
+<td align="center" width="50%"><a href="media/github/pages/terminal-ancien.webp"><img src="media/github/pages/terminal-ancien.webp" width="420" alt="Page Contributeurs GitHub, Terminal (ancienne version) : 2 commits, n°5"></a><br><b>Terminal (ancienne version)</b><br>Interface · 2 commits · n°5</td>
 </tr>
 </table>
 
