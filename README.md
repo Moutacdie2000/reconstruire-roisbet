@@ -93,25 +93,91 @@ La série raconte le chantier après coup, épisode par épisode. Chaque épisod
 
 ## Preuves
 
-Chiffres relevés via l'API GitHub au 06/12/2026 : **10 565 contributions en 2026, dont 10 250 dans des dépôts privés**. Le code étant privé, ces captures de profil sont la trace publique de l'activité.
+### Contributions dans les dépôts privés
 
-![Profil GitHub](media/github/01-profil.png)
+Une carte GitHub par dépôt, nommée par sa fonction : mes commits, mes lignes et mon rang parmi les contributeurs. La page Contributeurs de GitHub ne compte que les commits de la branche principale de chaque dépôt (travail fusionné, commits de fusion exclus) : ces chiffres sont donc inférieurs à mon total global de plus de 5 300 commits sur l'ensemble des branches.
+
+**24 dépôts, 3 487 commits sur les branches principales, n°1 sur 11.**
+
+| Élément | Type | Commits | Rang |
+|---|---|---:|---:|
+| Back-office | Interface | 1 219 | n°1 |
+| Caisse POS | Interface | 356 | n°1 |
+| Tickets et paris | Service | 336 | n°1 |
+| Cotes (fournisseurs) | Service | 324 | n°3 |
+| Portefeuille | Service | 303 | n°1 |
+| Authentification et droits | Service | 201 | n°1 |
+| Site joueur | Interface | 196 | n°2 |
+| Poste parieur et codes de réservation | Interface | 123 | n°1 |
+| Promotions et fidélité | Service | 71 | n°1 |
+| Pare-feu des paris | Service | 57 | n°2 |
+| Bibliothèques partagées | Outillage | 49 | n°2 |
+| Espace partenaires | Interface | 35 | n°1 |
+| Bornes et terminal | Interface | 35 | n°3 |
+| Support (service) | Service | 34 | n°2 |
+| Contenu | Service | 33 | n°1 |
+| Diffusion | Service | 25 | n°1 |
+| Audit | Service | 24 | n°1 |
+| Console support | Interface | 23 | n°2 |
+| Infrastructure et déploiement | Outillage | 18 | n°3 |
+| Écran TV de salle | Interface | 9 | n°3 |
+| Scripts d’exploitation | Outillage | 9 | n°5 |
+| Espace de travail de la plateforme | Outillage | 3 | n°2 |
+| Kiosque | Interface | 2 | n°4 |
+| Terminal (ancienne version) | Interface | 2 | n°5 |
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="media/github/cartes/back-office.png"><img src="media/github/cartes/back-office.png" width="320" alt="Back-office : 1 219 commits, n°1"></a><br><b>Back-office</b><br>Interface · 1 219 commits · n°1</td>
+<td align="center" width="33%"><a href="media/github/cartes/caisse-pos.png"><img src="media/github/cartes/caisse-pos.png" width="320" alt="Caisse POS : 356 commits, n°1"></a><br><b>Caisse POS</b><br>Interface · 356 commits · n°1</td>
+<td align="center" width="33%"><a href="media/github/cartes/tickets-paris.png"><img src="media/github/cartes/tickets-paris.png" width="320" alt="Tickets et paris : 336 commits, n°1"></a><br><b>Tickets et paris</b><br>Service · 336 commits · n°1</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="media/github/cartes/cotes.png"><img src="media/github/cartes/cotes.png" width="320" alt="Cotes (fournisseurs) : 324 commits, n°3"></a><br><b>Cotes (fournisseurs)</b><br>Service · 324 commits · n°3</td>
+<td align="center" width="33%"><a href="media/github/cartes/portefeuille.png"><img src="media/github/cartes/portefeuille.png" width="320" alt="Portefeuille : 303 commits, n°1"></a><br><b>Portefeuille</b><br>Service · 303 commits · n°1</td>
+<td align="center" width="33%"><a href="media/github/cartes/authentification.png"><img src="media/github/cartes/authentification.png" width="320" alt="Authentification et droits : 201 commits, n°1"></a><br><b>Authentification et droits</b><br>Service · 201 commits · n°1</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="media/github/cartes/site-joueur.png"><img src="media/github/cartes/site-joueur.png" width="320" alt="Site joueur : 196 commits, n°2"></a><br><b>Site joueur</b><br>Interface · 196 commits · n°2</td>
+<td align="center" width="33%"><a href="media/github/cartes/poste-parieur.png"><img src="media/github/cartes/poste-parieur.png" width="320" alt="Poste parieur et codes de réservation : 123 commits, n°1"></a><br><b>Poste parieur et codes de réservation</b><br>Interface · 123 commits · n°1</td>
+<td align="center" width="33%"><a href="media/github/cartes/promotions.png"><img src="media/github/cartes/promotions.png" width="320" alt="Promotions et fidélité : 71 commits, n°1"></a><br><b>Promotions et fidélité</b><br>Service · 71 commits · n°1</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="media/github/cartes/pare-feu.png"><img src="media/github/cartes/pare-feu.png" width="320" alt="Pare-feu des paris : 57 commits, n°2"></a><br><b>Pare-feu des paris</b><br>Service · 57 commits · n°2</td>
+<td align="center" width="33%"><a href="media/github/cartes/bibliotheques.png"><img src="media/github/cartes/bibliotheques.png" width="320" alt="Bibliothèques partagées : 49 commits, n°2"></a><br><b>Bibliothèques partagées</b><br>Outillage · 49 commits · n°2</td>
+<td align="center" width="33%"><a href="media/github/cartes/espace-partenaires.png"><img src="media/github/cartes/espace-partenaires.png" width="320" alt="Espace partenaires : 35 commits, n°1"></a><br><b>Espace partenaires</b><br>Interface · 35 commits · n°1</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="media/github/cartes/bornes.png"><img src="media/github/cartes/bornes.png" width="320" alt="Bornes et terminal : 35 commits, n°3"></a><br><b>Bornes et terminal</b><br>Interface · 35 commits · n°3</td>
+<td align="center" width="33%"><a href="media/github/cartes/support-service.png"><img src="media/github/cartes/support-service.png" width="320" alt="Support (service) : 34 commits, n°2"></a><br><b>Support (service)</b><br>Service · 34 commits · n°2</td>
+<td align="center" width="33%"><a href="media/github/cartes/contenu.png"><img src="media/github/cartes/contenu.png" width="320" alt="Contenu : 33 commits, n°1"></a><br><b>Contenu</b><br>Service · 33 commits · n°1</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="media/github/cartes/diffusion.png"><img src="media/github/cartes/diffusion.png" width="320" alt="Diffusion : 25 commits, n°1"></a><br><b>Diffusion</b><br>Service · 25 commits · n°1</td>
+<td align="center" width="33%"><a href="media/github/cartes/audit.png"><img src="media/github/cartes/audit.png" width="320" alt="Audit : 24 commits, n°1"></a><br><b>Audit</b><br>Service · 24 commits · n°1</td>
+<td align="center" width="33%"><a href="media/github/cartes/console-support.png"><img src="media/github/cartes/console-support.png" width="320" alt="Console support : 23 commits, n°2"></a><br><b>Console support</b><br>Interface · 23 commits · n°2</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="media/github/cartes/infrastructure.png"><img src="media/github/cartes/infrastructure.png" width="320" alt="Infrastructure et déploiement : 18 commits, n°3"></a><br><b>Infrastructure et déploiement</b><br>Outillage · 18 commits · n°3</td>
+<td align="center" width="33%"><a href="media/github/cartes/ecran-tv.png"><img src="media/github/cartes/ecran-tv.png" width="320" alt="Écran TV de salle : 9 commits, n°3"></a><br><b>Écran TV de salle</b><br>Interface · 9 commits · n°3</td>
+<td align="center" width="33%"><a href="media/github/cartes/scripts.png"><img src="media/github/cartes/scripts.png" width="320" alt="Scripts d’exploitation : 9 commits, n°5"></a><br><b>Scripts d’exploitation</b><br>Outillage · 9 commits · n°5</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="media/github/cartes/workspace.png"><img src="media/github/cartes/workspace.png" width="320" alt="Espace de travail de la plateforme : 3 commits, n°2"></a><br><b>Espace de travail de la plateforme</b><br>Outillage · 3 commits · n°2</td>
+<td align="center" width="33%"><a href="media/github/cartes/kiosque.png"><img src="media/github/cartes/kiosque.png" width="320" alt="Kiosque : 2 commits, n°4"></a><br><b>Kiosque</b><br>Interface · 2 commits · n°4</td>
+<td align="center" width="33%"><a href="media/github/cartes/terminal-ancien.png"><img src="media/github/cartes/terminal-ancien.png" width="320" alt="Terminal (ancienne version) : 2 commits, n°5"></a><br><b>Terminal (ancienne version)</b><br>Interface · 2 commits · n°5</td>
+</tr>
+</table>
+
+### Graphe de contributions 2026
+
+Chiffres relevés via l'API GitHub au 06/12/2026 : **10 565 contributions en 2026, dont 10 250 dans des dépôts privés**. Le code étant privé, ces captures sont la trace publique de l'activité.
 
 ![Contributions 2026](media/github/02-contributions-2026.png)
 
 ![Activité par mois](media/github/03-activite-par-mois.png)
 
-![Contributions 2025](media/github/04-contributions-2025.png)
-
-![Contributions 2024](media/github/04-contributions-2024.png)
-
-![Dépôts publics](media/github/05-depots-publics.png)
-
 Version en ligne, avec les vidéos intégrées : [moutacdie2000.github.io/roisbet.html](https://moutacdie2000.github.io/roisbet.html).
-
-## Contributions dans les dépôts privés
-
-Captures à venir.
 
 ## Contact
 
